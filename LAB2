@@ -1,0 +1,18 @@
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body bgcolor="green">
+    <h1>Ayush Nair</h1>
+    <h2>CS2579</h2>
+    <pre>
+        <i>this is the txt written in italics</i>
+        <b>this is the txt written in bold</b>
+        <u>this is the txt written in underline</u>
+    </pre>
+    <footer>
+        THANKYOU FOR VISITING THIS SITE
+    </footer>
+
+</body>
+</html>
